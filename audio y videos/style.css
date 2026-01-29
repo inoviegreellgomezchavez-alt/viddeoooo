@@ -1,0 +1,19 @@
+body {
+    background-color: lightblue;
+    color: black;
+    font-family: Arial;
+    text-align: center;
+}
+
+body{
+    color: rgb(53, 9, 153);
+}
+
+body {
+    color: green;
+}
+
+audio {
+    width: 300px;
+    border-radius: 10px;
+}
